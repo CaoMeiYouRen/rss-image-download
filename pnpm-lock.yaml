@@ -44,11 +44,11 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       axios:
-        specifier: ^1.21.0
-        version: 1.21.0(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)
+        specifier: ^1.21.1
+        version: 1.21.1(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)
       axios-retry:
         specifier: ^4.5.0
-        version: 4.5.0(axios@1.21.0(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0))
+        version: 4.5.0(axios@1.21.1(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0))
       better-bytes:
         specifier: ^1.2.6
         version: 1.2.6
@@ -1170,11 +1170,12 @@ packages:
 
   axios-retry@4.5.0:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
+    deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
       axios: 0.x || 1.x
 
-  axios@1.21.0:
-    resolution: {integrity: sha512-YCzXMB53Q9PZBsh7yN7wtapit4WepwcHS2fP8QhGsBxSz5YtgYobV7GGlWlAJi+RxfU77GQTQi2DSLUma42EYA==}
+  axios@1.21.1:
+    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
 
   b4a@1.9.0:
     resolution: {integrity: sha512-dpfcF9fDNR6++cthXR67iyhgqWy9CBouAvIWhIntzBG6cvK/cnIPiZQjBwi/ZqjjBEDGfoNDtmB0kTjroOJ3pQ==}
@@ -4892,12 +4893,12 @@ snapshots:
 
   await-to-js@3.0.0: {}
 
-  axios-retry@4.5.0(axios@1.21.0(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)):
+  axios-retry@4.5.0(axios@1.21.1(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)):
     dependencies:
-      axios: 1.21.0(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)
+      axios: 1.21.1(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)
       is-retry-allowed: 2.2.0
 
-  axios@1.21.0(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0):
+  axios@1.21.1(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0):
     dependencies:
       follow-redirects: 1.16.2(debug@4.4.3(supports-color@7.1.0))
       form-data: 4.0.6
@@ -6775,7 +6776,7 @@ snapshots:
   push-all-in-one@4.7.0(supports-color@7.1.0):
     dependencies:
       '@colors/colors': 1.6.1
-      axios: 1.21.0(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)
+      axios: 1.21.1(debug@4.4.3(supports-color@7.1.0))(supports-color@7.1.0)
       debug: 4.4.3(supports-color@7.1.0)
       https-proxy-agent: 9.1.0(supports-color@7.1.0)
       nodemailer: 9.1.1

@@ -9,7 +9,7 @@ import { Downloader } from './core/downloader'
 import { parseRss } from './core/rss'
 import { zipDirectories } from './utils/zip'
 import { BaiduPCS } from './utils/baidu'
-import { formatDate } from './utils/helper'
+import { formatDate, getErrorMessage } from './utils/helper'
 import {
     hasDownloaded,
     recordDownload,
@@ -154,7 +154,7 @@ async function mainJob() {
         console.log(`[${new Date().toLocaleString()}] RSS 抓取任务完成，共下载 ${downloadCount} 张图片。`)
     } catch (error) {
         console.error('任务执行失败:', error)
-        await sendPush('抓取任务失败', error.message)
+        await sendPush('抓取任务失败', getErrorMessage(error))
     }
 }
 
@@ -287,7 +287,7 @@ async function archiveJob(includeToday: boolean = ARCHIVE_INCLUDE_TODAY) {
         }
     } catch (error) {
         console.error('备份任务失败:', error)
-        await sendPush('备份任务异常', error.message)
+        await sendPush('备份任务异常', getErrorMessage(error))
     }
 }
 

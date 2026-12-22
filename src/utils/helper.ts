@@ -1,4 +1,12 @@
 /**
+ * 从 unknown 异常中安全提取错误消息
+ * @param error 捕获到的异常
+ */
+export function getErrorMessage(error: unknown): string {
+    return error instanceof Error ? error.message : String(error)
+}
+
+/**
  * 延迟执行
  * @param ms 毫秒
  */

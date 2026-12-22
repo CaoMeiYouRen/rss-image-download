@@ -4,7 +4,7 @@ import fs from 'fs-extra'
 import axios from 'axios'
 import axiosRetry from 'axios-retry'
 import PQueue from 'p-queue'
-import { sleep } from '@/utils/helper'
+import { getErrorMessage, sleep } from '@/utils/helper'
 import { decodeResponseBody } from '@/utils/response'
 
 axiosRetry(axios, { retries: 3, retryDelay: axiosRetry.exponentialDelay })
@@ -159,7 +159,7 @@ export class Downloader {
                 await fs.writeFile(finalPath, buffer)
                 return finalPath
             } catch (error) {
-                console.error(`下载失败 [${url}]:`, error.message)
+                console.error(`下载失败 [${url}]:`, getErrorMessage(error))
                 return null
             }
         })

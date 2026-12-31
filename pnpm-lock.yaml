@@ -44,11 +44,11 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       axios:
-        specifier: ^1.21.1
-        version: 1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: ^1.23.0
+        version: 1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       axios-retry:
         specifier: ^4.5.0
-        version: 4.5.0(axios@1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))
+        version: 4.5.0(axios@1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))
       better-bytes:
         specifier: ^1.2.6
         version: 1.2.6
@@ -1302,8 +1302,8 @@ packages:
     peerDependencies:
       axios: 0.x || 1.x
 
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   b4a@1.9.0:
     resolution: {integrity: sha512-dpfcF9fDNR6++cthXR67iyhgqWy9CBouAvIWhIntzBG6cvK/cnIPiZQjBwi/ZqjjBEDGfoNDtmB0kTjroOJ3pQ==}
@@ -5069,12 +5069,12 @@ snapshots:
 
   await-to-js@3.0.0: {}
 
-  axios-retry@4.5.0(axios@1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)):
+  axios-retry@4.5.0(axios@1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)):
     dependencies:
-      axios: 1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+      axios: 1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       is-retry-allowed: 2.2.0
 
-  axios@1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
+  axios@1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@7.2.0))
       form-data: 4.0.6
@@ -6964,7 +6964,7 @@ snapshots:
   push-all-in-one@4.7.3(supports-color@7.2.0):
     dependencies:
       '@colors/colors': 1.6.1
-      axios: 1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+      axios: 1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       debug: 4.4.3(supports-color@7.2.0)
       https-proxy-agent: 9.1.0(supports-color@7.2.0)
       nodemailer: 10.6.3

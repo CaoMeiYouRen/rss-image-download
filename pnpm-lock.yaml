@@ -129,8 +129,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.1
       conventional-changelog-cmyr-config:
-        specifier: ^3.1.2
-        version: 3.1.2(supports-color@7.2.0)
+        specifier: ^3.1.3
+        version: 3.1.3(supports-color@7.2.0)
       cross-env:
         specifier: ^10.0.0
         version: 10.1.0
@@ -1539,8 +1539,8 @@ packages:
     resolution: {integrity: sha512-HdxRxuS8bBXVIuo4V82gvSwAXT0vYQUizrjs/izmPg5JdDstr8v8I5hduGL3iQbG+o310dUDxC4+LetuS5hu9w==}
     engines: {node: '>=22'}
 
-  conventional-changelog-cmyr-config@3.1.2:
-    resolution: {integrity: sha512-9roTUAub9cFrBEK5KsKXlGabEIAC2BrhxRx0lq1r/f/CElob1KHI+MoZ41xKsuxLQbZqTWaPb7BiVX9C/PAVvQ==}
+  conventional-changelog-cmyr-config@3.1.3:
+    resolution: {integrity: sha512-C3EQtCqf8X5PrJhJyBzmCmfIbhD6I+3rO8p5Wj7I+UJuiTN181SxIduB9uiwvpCDua6CLwAFHRzhiiVfAFM3ag==}
     engines: {node: '>=18'}
 
   conventional-changelog-conventionalcommits@10.4.1:
@@ -1728,6 +1728,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -5287,7 +5288,7 @@ snapshots:
   commitizen@4.3.2(@types/node@26.6.11)(typescript@6.0.3):
     dependencies:
       cachedir: 2.4.0
-      cz-conventional-changelog: 3.3.0(@types/node@26.6.11)(typescript@6.0.3)
+      cz-conventional-changelog: 3.3.0(typescript@6.0.3)
       dedent: 0.7.0
       detect-indent: 6.1.0
       find-node-modules: 2.1.3
@@ -5339,7 +5340,7 @@ snapshots:
     dependencies:
       '@conventional-changelog/template': 1.4.1
 
-  conventional-changelog-cmyr-config@3.1.2(supports-color@7.2.0):
+  conventional-changelog-cmyr-config@3.1.3(supports-color@7.2.0):
     dependencies:
       compare-func: 2.0.0
       debug: 4.4.3(supports-color@7.2.0)
@@ -5439,7 +5440,7 @@ snapshots:
       - '@types/node'
       - typescript
 
-  cz-conventional-changelog@3.3.0(@types/node@26.6.11)(typescript@6.0.3):
+  cz-conventional-changelog@3.3.0(typescript@6.0.3):
     dependencies:
       chalk: 2.4.2
       commitizen: 4.3.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -5450,7 +5451,6 @@ snapshots:
     optionalDependencies:
       '@commitlint/load': 21.3.0(typescript@6.0.3)
     transitivePeerDependencies:
-      - '@types/node'
       - typescript
 
   data-view-buffer@1.0.2:
